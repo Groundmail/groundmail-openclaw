@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8 (2026-11-30)
+
+- Uses zod 4.6.7, the version OpenClaw 2026.11.10 ships, so the two share one copy.
+
 ## 0.1.7 (2026-11-14)
 
 - README: "Why Groundmail" now covers agent mailboxes and how each kind of mail sends from its own IPs.
