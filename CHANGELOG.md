@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9 (2026-12-02)
+
+- The README no longer says product and newsletter mail each have their own IPs. Transactional mail does. Product and newsletter mail share IPs.
+
 ## 0.1.8 (2026-11-30)
 
 - Uses zod 4.6.7, the version OpenClaw 2026.11.10 ships, so the two share one copy.
